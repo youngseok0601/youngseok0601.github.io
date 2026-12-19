@@ -66,6 +66,7 @@ params:
             # - name: Notion
             #   url: ""
 
+ 
     socialIcons:
         - name: Email
           url: "mailto:rainstay1417@korea.ac.kr"
@@ -73,6 +74,7 @@ params:
           url: "https://github.com/youngseok0601"
         - name: ORCID
           url: "https://orcid.org/0009-0003-9988-3957"
+
     assets:
         disableScrollBarStyle: true
     cover:
