@@ -57,7 +57,7 @@ params:
             Welcome to my personal website!
           imageUrl: "picture.jpg"
           imageWidth: 160
-          imageHeight: 160
+          imageHeight: 213
           buttons:
             - name: Publications
               url: papers/
