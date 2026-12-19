@@ -1,5 +1,6 @@
-baseURL: "https://pascalmichaillat.org/hugo-website/" 
-title: Moritz-Maria von Igelfeld
+
+baseURL: "https://youngseok0601.github.io/"
+title: Youngseok's Personal Website
 theme: PaperMod
 
 enableInlineShortcodes: true
@@ -12,27 +13,21 @@ taxonomies:
 
 menu:
     main:
-        - name: Books
-          url: books/
-          weight: 5 
-        - name: Papers
+        - name: Publications
           url: papers/
+          weight: 1
+        - name: Education
+          url: education/
           weight: 2
-        - name: Courses
-          url: courses/
-          weight: 3
-        - name: Data
-          url: data/
-          weight: 4 
-        - name: Blog
-          url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-          weight: 6
+        # - name: Notion
+        #   url: ""
+        #   weight: 3
 
 params:
-    description: "This website hosts Moritz-Maria von Igelfeld's research papers, books, course materials, data, curriculum vitae, and contact information."
-    author: Moritz-Maria von Igelfeld
-    # googleAnalyticsID: G-XXXXX
-    DateFormat: January 2006
+    description: "Personal academic website of Youngseok Yu."
+    author: Youngseok Yu
+    # googleAnalyticsID: "G-XXXXX"
+    DateFormat: "January 2006"
     defaultTheme: light
     hideFooter: false
     disableThemeToggle: true
@@ -44,7 +39,6 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: [books, courses, papers, data]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -52,60 +46,40 @@ params:
     UseHugoToc: true
     comments: false
     math: true
+
     profileMode:
           enabled: true
-          title: Professor Dr von Igelfeld
-          subtitle: "I am a Professor in the Institute of Romance Philology at the University of Regensburg, Germany. My research focuses on Portuguese irregular verbs. I was a doctoral student of Professor Dr Dieter Vogelsang in Munich, and later a second assistant of Professor Walter Schoeffler-Henschell at the University of Wiesbaden."
-          imageUrl: picture.jpeg
+          title: Youngseok Yu
+          subtitle: |
+            Hello.
+            I'm Youngseok Yu, an undergraduate researcher at Korea University.
+            My research interests include **computer architecture**, **system software**.
+            Welcome to my personal website!
+          imageUrl: "picture.jpg"
           imageWidth: 160
           imageHeight: 160
           buttons:
-            - name: Papers
+            - name: Publications
               url: papers/
-            - name: Data
-              url: data/
-            - name: Books
-              url: books/
-            - name: Courses
-              url: courses/
-            - name: Tags
-              url: tags/
-            - name: Archive
-              url: archive/
-            - name: Blog
-              url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+            - name: Education
+              url: education/
+            # - name: Notion
+            #   url: ""
 
     socialIcons:
-        - name: CV
-          url: cv.pdf
         - name: Email
-          url: mailto:user@gmail.com
-        - name: Zoom
-          url: https://www.zoom.us/my/user
-        - name: Location
-          url: location/
-        - name: Office Hours
-          url: officehours/
-        - name: Google Scholar
-          url: https://scholar.google.com/citations?user=user
+          url: "mailto:rainstay1417@korea.ac.kr"
         - name: GitHub
-          url: https://github.com/user
-        - name: YouTube
-          url: https://www.youtube.com/@user
-        - name: Substack
-          url: https://user.substack.com
-        - name: Twitter
-          url: https://x.com/user
-        - name: Bluesky
-          url: https://bsky.app/profile/user.bsky.social
-
+          url: "https://github.com/youngseok0601"
+        - name: ORCID
+          url: "https://orcid.org/0009-0003-0000-0000"
     assets:
         disableScrollBarStyle: true
     cover:
         hiddenInList: false
         hiddenInSingle: true
     label:
-      text: Moritz-Maria von Igelfeld
+      text: "Youngseok Yu"
       icon: favicon.ico
       iconHeight: 18
 
@@ -115,8 +89,7 @@ markup:
             unsafe: true
     highlight:
         guessSyntax: true
-        noClasses: false
-        style: xcode 
+        style: autumn
     tableOfContents:
         endLevel: 2
         ordered: false

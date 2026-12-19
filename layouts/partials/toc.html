@@ -2,8 +2,12 @@
 {{- $has_headers := ge (len $headers) 1 -}}
 {{- if $has_headers -}}
 <div class="toc">
-    <div class="details">{{- i18n "toc" | default "Table of Contents" }}</div>
-    <div class="inner">
+    <details {{if (.Param "TocOpen") }} open{{ end }}>
+        <summary accesskey="c">
+            <span class="details">{{- i18n "toc" | default "Table of Contents" }}</span>
+        </summary>
+
+        <div class="inner">
             {{- if (.Param "UseHugoToc") }}
             {{- .TableOfContents -}}
             {{- else }}
@@ -86,6 +90,7 @@
             {{- end }}
             </ul>
             {{- end }}
-    </div>
+        </div>
+    </details>
 </div>
 {{- end }}

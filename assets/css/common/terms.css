@@ -1,31 +1,19 @@
-/* Style list of tags */
-
-/* List layout */
-
 .terms-tags li {
     display: inline-block;
-    margin-left: 0px;
-    margin-right: 12px;
-    margin-top: 0px;
-    margin-bottom: 12px;
+    margin: 10px;
     font-weight: 400;
 }
-
-/* Tag layout */
 
 .terms-tags a {
     display: block;
     padding: 3px 10px;
-    background: var(--entry);
+    background: var(--tertiary);
     border-radius: 6px;
-    border: 1px solid var(--border);
-    font-size: var(--meta-size);
-    transition: all 0.15s ease-in-out;
+    transition: transform 0.1s;
+    font-size: var(--homesize);
 }
-
-/* Highlighted tags */
 
 .terms-tags a:hover {
     background: var(--lightcolor);
-    border: 1px solid var(--darkcolor);
 }
+
